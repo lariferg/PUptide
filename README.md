@@ -1,7 +1,7 @@
 # PUptide
 PUptide is a biased SVM classifier that predicts whether consensus proprotein convertase motifs are cleaved.
 
-Consensus proprotein convertase motif: (R/K)-X<sub>n</sub>-(R/K) where X is any amino acid and n = 0, 2, 4 or 6
+Consensus proprotein convertase motif: (R/K)-X<sub>n</sub>-(R/K) where X is any amino acid and n = 0, 2, 4 or 6.
 
 ## Associated paper
 PUptide: Predicting proprotein convertase cleavage sites using learned protein representations and positive–unlabelled learning
@@ -15,7 +15,7 @@ The source data used to generate PUptide are available on [Hugging Face](http://
 
 The simplest way to use PUptide is to use the [one-click PUptide colab notebook](https://colab.research.google.com/github/lariferg/PUptide/blob/main/One-click%20PUptide.ipynb). Note that PUptide uses cuML, so you must connect to a colab GPU runtime.
 
-Note that you will need a [BioLib account](https://biolib.com/sign-up/) to run DeepTMHMM2 predictions (optional), and a [Biohub account and API key](https://biohub.ai/api-access/api-keys) to obtain ESMC embeddings. Both are available at no cost.
+Other prerequisites include a [BioLib account](https://biolib.com/sign-up/) to run DeepTMHMM2 predictions (optional), and a [Biohub account and API key](https://biohub.ai/api-access/api-keys) to obtain ESMC embeddings. Both are available at no cost.
 
 ## How to train a PUptide
 If you want to train your own PUptide:
