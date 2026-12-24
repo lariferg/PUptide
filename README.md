@@ -5,7 +5,7 @@ Consensus proprotein convertase motif: (R/K)-X<sub>n</sub>-(R/K) where X is any 
 
 ## Associated paper
 PUptide: Predicting proprotein convertase cleavage sites using learned protein representations and positive–unlabelled learning
-(bioRxiv manuscript undergoing screening)
+(bioRxiv pending)
 
 The source data used to generate PUptide are available at http://huggingface.co/datasets/lariferg/PUptide/tree/main
 
@@ -19,13 +19,13 @@ Note that you will need a [BioLib account](https://biolib.com/sign-up/) to run D
 
 ## How to train a PUptide
 If you want to train your own PUptide:
-  - Training dataset: placeholder
-  - ESMC embeddings: placeholder
+  - Training dataset: https://github.com/lariferg/PUptide/blob/main/datasets/human_training.csv
+  - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/esmc_embeddings_layer78.h5
   - Script: [PUptide_training.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_training.ipynb)
 
 ## PUptide x worms
 If you want to try PUptide on an independent _C. elegans_ dataset:
-  - Validation dataset: placeholder
+  - Validation dataset: https://github.com/lariferg/PUptide/blob/main/datasets/celegans_test.csv
   - ESMC embeddings: placeholder
   - Script: [PUptide_validation.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
 
