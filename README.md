@@ -5,7 +5,7 @@ PUptide is a biased SVM that predicts whether proprotein convertase consensus mo
 PUptide: Predicting proprotein convertase cleavage sites using learned protein representations and positive–unlabelled learning
 (bioRxiv manuscript undergoing screening)
 
-The source data used to generate PUptide are available at http://huggingface.co/datasets/lariferg/PUptide
+The source data used to generate PUptide are available at http://huggingface.co/datasets/lariferg/PUptide/tree/main
 
 Dataset and model weights are available at this GitHub repository.
 
