@@ -1,5 +1,5 @@
 # PUptide
-PUptide is a biased SVM that predicts whether consensus proprotein convertase motifs are cleaved.
+PUptide is a biased SVM classifier that predicts whether consensus proprotein convertase motifs are cleaved.
 
 Consensus proprotein convertase motif: (R/K)-X<sub>n</sub>-(R/K) where X is any amino acid and n = 0, 2, 4 or 6
 
