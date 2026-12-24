@@ -51,11 +51,11 @@ To develop PUptide, we initially started with AlphaFold 3 structural outputs and
     - Script: placeholder
 
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
-    - ESMC-6B layer sweep:
-      - Embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep
-      - Script: 
+  - ESMC-6B layer sweep:
+    - Embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep
+- Script: 
     - Comparison to AF3 representations:
-      - Script: 
+    - Script: 
 
 ## References
 
