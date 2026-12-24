@@ -9,7 +9,7 @@ PUptide: Predicting proprotein convertase cleavage sites using learned protein r
 
 The source data used to generate PUptide are available at http://huggingface.co/datasets/lariferg/PUptide/tree/main
 
-Dataset and model weights are available at this GitHub repository.
+[Datasets](https://github.com/lariferg/PUptide/tree/main/datasets) and [model weights](https://github.com/lariferg/PUptide/tree/main/PUptide) are available at this GitHub repository.
 
 ## Running PUptide
 
