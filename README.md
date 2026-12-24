@@ -42,17 +42,17 @@ If you want to try out PUptide on the SignalP 6.0 and DeepTMHMM2 predicted human
 ## Development of a PUptide
 To develop PUptide, we initially started with AlphaFold 3 structural outputs and representations.
   - AF3 structures:
-    - Predicted structures: placeholder
+    - Predicted structures: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_outputs/af3_output
     - Script: placeholder
   - AF3 reprentations:
-    - Single representations:
-    - Pair representations:
+    - Single representations: https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5
+    - Pair representations: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings
     - Combined model: 
     - Script: placeholder
 
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
     - ESMC-6B layer sweep:
-      - Embeddings: 
+      - Embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep
       - Script: 
     - Comparison to AF3 representations:
       - Script: 
