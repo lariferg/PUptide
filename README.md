@@ -56,13 +56,13 @@ We then tested ESMC embeddings from the 6 billion parameter model and found that
 ## References
 
 Language Modeling Materializes a World Model of Protein Biology.
-Candido, S _et al._ _bioRxiv_ 2026.06.03.729735; doi: https://doi.org/10.64898/2026.06.03.729735
+Candido, S _et al._ _bioRxiv_ 2026.06.03.729735. https://doi.org/10.64898/2026.06.03.729735
 
 SignalP 6.0 predicts all five types of signal peptides using protein language models.
 Teufel, F. _et al._  _Nat Biotechnol_ 40, 1023–1025 (2022). https://doi.org/10.1038/s41587-021-01156-3
 
 DeepTMHMM2 enables accurate prediction of transmembrane protein topology and subcellular location.
-Teufel, F. _et al._ _bioRxiv_ 2026.08.24.746435; doi: https://doi.org/10.64898/2026.08.24.746435
+Teufel, F. _et al._ _bioRxiv_ 2026.08.24.746435. https://doi.org/10.64898/2026.08.24.746435
 
 Accurate structure prediction of biomolecular interactions with AlphaFold 3.
 Abramson, J. _et al._ _Nature_ 630, 493–500 (2024). https://doi.org/10.1038/s41586-024-07487-w
