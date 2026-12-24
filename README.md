@@ -13,7 +13,7 @@ The source data used to generate PUptide are available on [Hugging Face](http://
 
 ## Running PUptide
 
-The simplest way to use PUptide is to use the [one-click PUptide colab notebook](https://colab.research.google.com/github/lariferg/PUptide/blob/main/One-click%20PUptide.ipynb).
+The simplest way to use PUptide is to use the [one-click PUptide colab notebook](https://colab.research.google.com/github/lariferg/PUptide/blob/main/One-click%20PUptide.ipynb). Note that PUptide uses cuML, so you must connect to a colab GPU runtime.
 
 Note that you will need a [BioLib account](https://biolib.com/sign-up/) to run DeepTMHMM2 predictions (optional), and a [Biohub account and API key](https://biohub.ai/api-access/api-keys) to obtain ESMC embeddings. Both are available at no cost.
 
@@ -24,8 +24,14 @@ If you want to train your own PUptide:
   - Training Script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_training.ipynb
 
 ## PUptide x worms
-If you want to try PUptide on an independent _C. elegans_ dataset:
+If you want to test PUptide on an independent _C. elegans_ dataset:
   - Validation dataset: https://github.com/lariferg/PUptide/blob/main/datasets/celegans_test.csv
+  - ESMC embeddings: placeholder
+  - Script: [PUptide_validation.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+
+## PUptide x human secretome
+If you want to try out PUptide on the SignalP 6.0 and DeepTMHMM2 predicted human secretome:
+  - Exploratory dataset: placeholder
   - ESMC embeddings: placeholder
   - Script: [PUptide_validation.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
 
@@ -39,9 +45,24 @@ To develop PUptide, we initially started with AlphaFold 3 structural outputs and
     - Pair representations:
     - Combined model
     - Script: [PUptide_development_AF3representations.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
     - ESMC-6B layer sweep:
       - Embeddings: 
       - Script: [PUptide_development_AF3structure.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
     - Comparison to AF3 representations:
       - Script: [PUptide_development_AF3structure.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+
+## References
+
+Language Modeling Materializes a World Model of Protein Biology.
+Candido, S _et al._ _bioRxiv_ 2026.06.03.729735; doi: https://doi.org/10.64898/2026.06.03.729735
+
+SignalP 6.0 predicts all five types of signal peptides using protein language models.
+Teufel, F. _et al._  _Nat Biotechnol_ 40, 1023–1025 (2022). https://doi.org/10.1038/s41587-021-01156-3
+
+DeepTMHMM2 enables accurate prediction of transmembrane protein topology and subcellular location.
+Teufel, F. _et al._ _bioRxiv_ 2026.08.24.746435; doi: https://doi.org/10.64898/2026.08.24.746435
+
+Accurate structure prediction of biomolecular interactions with AlphaFold 3.
+Abramson, J. _et al._ _Nature_ 630, 493–500 (2024). https://doi.org/10.1038/s41586-024-07487-w
