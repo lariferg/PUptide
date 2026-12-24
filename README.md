@@ -21,37 +21,37 @@ Other prerequisites include a [BioLib account](https://biolib.com/sign-up/) to r
 If you want to train your own PUptide:
   - Training dataset: https://github.com/lariferg/PUptide/blob/main/datasets/human_training.csv
   - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/esmc_embeddings_layer78.h5
-  - Training Script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_training.ipynb
+  - Training script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_training.ipynb
 
 ## PUptide x worms
 If you want to test PUptide on an independent _C. elegans_ dataset:
-  - Validation dataset: https://github.com/lariferg/PUptide/blob/main/datasets/celegans_test.csv
-  - ESMC embeddings: placeholder
-  - Script: [PUptide_validation.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+  - Independent test dataset: https://github.com/lariferg/PUptide/blob/main/datasets/celegans_test.csv
+  - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/celegans_validation/esmc_embeddings_celegans_layer78.h5
+  - Test script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_test.ipynb
 
 ## PUptide x human secretome
 If you want to try out PUptide on the SignalP 6.0 and DeepTMHMM2 predicted human secretome:
   - Exploratory dataset: placeholder
   - ESMC embeddings: placeholder
-  - Script: [PUptide_validation.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+  - Script: placeholder
 
 ## Development of a PUptide
 To develop PUptide, we initially started with AlphaFold 3 structural outputs and representations.
   - AF3 structures:
     - Predicted structures: placeholder
-    - Script: [PUptide_development_AF3structure.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+    - Script: placeholder
   - AF3 reprentations:
     - Single representations:
     - Pair representations:
-    - Combined model
-    - Script: [PUptide_development_AF3representations.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+    - Combined model: 
+    - Script: placeholder
 
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
     - ESMC-6B layer sweep:
       - Embeddings: 
-      - Script: [PUptide_development_AF3structure.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+      - Script: 
     - Comparison to AF3 representations:
-      - Script: [PUptide_development_AF3structure.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_validation.ipynb)
+      - Script: 
 
 ## References
 
