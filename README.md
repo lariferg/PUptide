@@ -21,7 +21,7 @@ Note that you will need a [BioLib account](https://biolib.com/sign-up/) to run D
 If you want to train your own PUptide:
   - Training dataset: https://github.com/lariferg/PUptide/blob/main/datasets/human_training.csv
   - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/esmc_embeddings_layer78.h5
-  - Script: [PUptide_training.ipynb](https://githubtocolab.com/lariferg/PUptide/blob/main/PUptide/PUptide_training.ipynb)
+  - Training Script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_training.ipynb
 
 ## PUptide x worms
 If you want to try PUptide on an independent _C. elegans_ dataset:
