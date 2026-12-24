@@ -7,7 +7,7 @@ Consensus proprotein convertase motif: (R/K)-X<sub>n</sub>-(R/K) where X is any 
 PUptide: Predicting proprotein convertase cleavage sites using learned protein representations and positive–unlabelled learning
 (bioRxiv pending)
 
-The source data used to generate PUptide are available at http://huggingface.co/datasets/lariferg/PUptide/tree/main
+The source data used to generate PUptide are available on [Hugging Face](http://huggingface.co/datasets/lariferg/PUptide/tree/main).
 
 [Datasets](https://github.com/lariferg/PUptide/tree/main/datasets) and [model weights](https://github.com/lariferg/PUptide/tree/main/PUptide) are available here in this GitHub repository.
 
