@@ -15,7 +15,7 @@ Dataset and model weights are available at this GitHub repository.
 
 The simplest way to use PUptide is to use the [one-click PUptide colab notebook](https://colab.research.google.com/github/lariferg/PUptide/blob/main/One-click%20PUptide.ipynb).
 
-Note that you will need a [BioLib account](https://biolib.com/sign-up/) to run DeepTMHMM2 predictions, and a [Biohub account and API key](https://biohub.ai/api-access/api-keys) to obtain ESMC embeddings. Both are available at no cost.
+Note that you will need a [BioLib account](https://biolib.com/sign-up/) to run DeepTMHMM2 predictions (optional), and a [Biohub account and API key](https://biohub.ai/api-access/api-keys) to obtain ESMC embeddings. Both are available at no cost.
 
 ## How to train a PUptide
 If you want to train your own PUptide:
