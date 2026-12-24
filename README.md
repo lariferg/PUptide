@@ -3,7 +3,7 @@ PUptide is a biased SVM classifier that predicts whether consensus proprotein co
 
 Consensus proprotein convertase motif: (R/K)-X<sub>n</sub>-(R/K) where X is any amino acid and n = 0, 2, 4 or 6.
 
-It is trained on a dataset of reviewed human proteins from UniProt possessing the keyword KW-0165 (“Cleavage on pair of basic residues”).
+It is trained on a dataset of [reviewed human proteins from UniProt possessing the keyword KW-0165 (“Cleavage on pair of basic residues”)](https://www.uniprot.org/uniprotkb?facets=reviewed%3Atrue%2Cmodel_organism%3A9606&query=%28keyword%3AKW-0165%29&view=cards).
 
 This tool is can be used to make predictions on how proteins are proteolytically processed by proprotein convertases. It can also be used to discover candidate bioactive peptide precursors.
 
