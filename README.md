@@ -25,34 +25,34 @@ Other prerequisites include a [BioLib account](https://biolib.com/sign-up/) to r
 
 ## How to train a PUptide
 If you want to train your own PUptide:
-  - Training dataset: https://github.com/lariferg/PUptide/blob/main/datasets/human_training.csv
-  - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/esmc_embeddings_layer78.h5
-  - Training script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_training.ipynb
+  - Training dataset: [human_training.csv](https://github.com/lariferg/PUptide/blob/main/datasets/human_training.csv)
+  - ESMC embeddings: [esmc_embeddings_layer78.h5](https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/esmc_embeddings_layer78.h5)
+  - Training script: [PUptide_training.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_training.ipynb)
 
 ## PUptide x worms
 If you want to test PUptide on an independent _C. elegans_ dataset:
-  - Independent test dataset: https://github.com/lariferg/PUptide/blob/main/datasets/celegans_test.csv
-  - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/celegans_validation/esmc_embeddings_celegans_layer78.h5
-  - Test script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_test.ipynb
+  - Independent test dataset: [celegans_test.csv](https://github.com/lariferg/PUptide/blob/main/datasets/celegans_test.csv)
+  - ESMC embeddings: [esmc_embeddings_celegans_layer78.h5](https://huggingface.co/datasets/lariferg/PUptide/blob/main/ESMC_embeddings/celegans_validation/esmc_embeddings_celegans_layer78.h5)
+  - Test script: [PUptide_test.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_test.ipynb)
 
 ## PUptide x human secretome
 PUptide was used on the SignalP 6.0 and DeepTMHMM2 predicted human secretome:
-  - Exploratory results: https://huggingface.co/datasets/lariferg/PUptide/blob/main/datasets/final_predictions_expanded_human_secretome.csv
-  - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/human_secretome
-  - Script to examine results: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_human_secretome_exploration.ipynb
+  - Exploratory results: [final_predictions_expanded_human_secretome.csv](https://huggingface.co/datasets/lariferg/PUptide/blob/main/datasets/final_predictions_expanded_human_secretome.csv)
+  - ESMC embeddings: [human_secretome](https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/human_secretome)
+  - Script to examine results: [PUptide_human_secretome_exploration.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_human_secretome_exploration.ipynb)
 
 ## Development of a PUptide
 To develop PUptide, we initially started with AlphaFold 3 structural outputs and representations.
-  - AF3 structures: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_outputs/af3_output
-  - Script using AF3-derived pLDDT and RSA for predictions: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_structural_features.ipynb
-  - AF3 single representations: https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5
-  - Script using single representations for predictions
-  - AF3 pair representations: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings
-  - Script using pair representations for predictions
-  - Script using single and pair representaitons for predictions
+  - AF3 structures: [af3_output](https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_outputs/af3_output)
+  - Script using AF3-derived pLDDT and RSA for predictions: [PUptide_development_AF3_structural_features.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_structural_features.ipynb)
+  - AF3 single representations: [single_embeddings.hdf5](https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5)
+  - Script using single representations for predictions: [PUptide_development_AF3_single_embeddings.ipynb](https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/PUptide_development_AF3_single_embeddings.ipynb)
+  - AF3 pair representations: [AF3_embeddings](https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings)
+  - Script using pair representations for predictions: 
+  - Script using single and pair representations for predictions: 
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
   - ESMC-6B layer sweep:
-    - Embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep
+    - Embeddings: [layer_sweep](https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep)
 - Script: 
     - Comparison to AF3 representations:
     - Script: 
