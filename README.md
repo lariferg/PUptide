@@ -44,13 +44,12 @@ PUptide was used on the SignalP 6.0 and DeepTMHMM2 predicted human secretome:
 ## Development of a PUptide
 To develop PUptide, we initially started with AlphaFold 3 structural outputs and representations.
   - AF3 structures: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_outputs/af3_output
-    - Using pLDDT and RSA for predictions: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_structural_features.ipynb
-  - AF3 reprentations:
-    - Single representations: https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5
-    - Pair representations: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings
-    - Combined model: 
-    - Script: placeholder
-
+  - Script using AF3-derived pLDDT and RSA for predictions: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_structural_features.ipynb
+  - AF3 single representations: https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5
+  - Script using single representations for predictions
+  - AF3 pair representations: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings
+  - Script using pair representations for predictions
+  - Script using single and pair representaitons for predictions
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
   - ESMC-6B layer sweep:
     - Embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep
