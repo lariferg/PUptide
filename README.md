@@ -50,6 +50,7 @@ To develop PUptide, we initially started with AlphaFold 3 structural outputs and
   - AF3 pair representations: [AF3_embeddings](https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings)
   - Script using pair representations for predictions: <p style="line-height: 0.25;"></p>
   - Script using single and pair representations for predictions:
+
 We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
   - ESMC-6B layer sweep:
     - Embeddings: [layer_sweep](https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep)
