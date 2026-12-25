@@ -39,7 +39,7 @@ If you want to test PUptide on an independent _C. elegans_ dataset:
 PUptide was used on the SignalP 6.0 and DeepTMHMM2 predicted human secretome:
   - Exploratory results: https://huggingface.co/datasets/lariferg/PUptide/blob/main/datasets/final_predictions_expanded_human_secretome.csv
   - ESMC embeddings: https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/human_secretome
-  - Script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_human_secretome_exploration.ipynb
+  - Script to examine results: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_human_secretome_exploration.ipynb
 
 ## Development of a PUptide
 To develop PUptide, we initially started with AlphaFold 3 structural outputs and representations.
