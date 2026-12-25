@@ -45,7 +45,7 @@ PUptide was used on the SignalP 6.0 and DeepTMHMM2 predicted human secretome:
 To develop PUptide, we initially started with AlphaFold 3 structural outputs and representations.
   - AF3 structures:
     - Predicted structures: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_outputs/af3_output
-    - Script: placeholder
+    - Script: https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_structural_features.ipynb
   - AF3 reprentations:
     - Single representations: https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5
     - Pair representations: https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings
