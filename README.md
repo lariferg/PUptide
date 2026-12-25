@@ -46,7 +46,7 @@ To develop PUptide, we initially started with AlphaFold 3 structural outputs and
   - AF3 structures: [af3_output](https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_outputs/af3_output)
   - Script using AF3-derived pLDDT and RSA for predictions: [PUptide_development_AF3_structural_features.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_structural_features.ipynb)
   - AF3 single representations: [single_embeddings.hdf5](https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/single_embeddings.hdf5)
-  - Script using single representations for predictions: [PUptide_development_AF3_single_embeddings.ipynb](https://huggingface.co/datasets/lariferg/PUptide/blob/main/AF3_embeddings/PUptide_development_AF3_single_embeddings.ipynb)
+  - Script using single representations for predictions: [PUptide_development_AF3_single_embeddings.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_single_embeddings.ipynb)
   - AF3 pair representations: [AF3_embeddings](https://huggingface.co/datasets/lariferg/PUptide/tree/main/AF3_embeddings)
   - Script using pair representations for predictions: 
   - Script using single and pair representations for predictions: 
