@@ -51,9 +51,10 @@ To develop PUptide, we initially started with AlphaFold 3 structural outputs and
   - Script using pair representations for predictions: [PUptide_development_AF3_pair_representations.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_pair_representations.ipynb)<p style="line-height: 0.25;"></p>
   - Script using single and pair representations for predictions: [PUptide_development_AF3_single&pair_representations.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_single&pair_representations.ipynb)<p style="line-height: 0.25;"></p>
 
-We then tested ESMC embeddings from the 6 billion parameter model, beginning with a layer sweep through the 80 transformer models.
+We then tested ESMC embeddings from the 6 billion parameter model, beginning with a layer sweep through the 80 transformer models. We found that an RBF SVM using layer 78 provided superior results to the AF3 model that uses both single and pair representations.
   - ESMC embeddings for the layer sweep: [layer_sweep](https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep)
-  - Script for the layer sweep: [PUptide_development_ESMC_layer_sweep.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_ESMC_layer_sweep.ipynb)
+  - Script for the layer sweep: [PUptide_development_ESMC_layer_sweep.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_ESMC_layer_sweep.ipynb)<p style="line-height: 0.25;"></p>
+  - Script for the comparison: 
 
 
 ## References
