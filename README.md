@@ -51,12 +51,10 @@ To develop PUptide, we initially started with AlphaFold 3 structural outputs and
   - Script using pair representations for predictions: [PUptide_development_AF3_pair_representations.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_pair_representations.ipynb)<p style="line-height: 0.25;"></p>
   - Script using single and pair representations for predictions: [PUptide_development_AF3_single&pair_representations.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_AF3_single&pair_representations.ipynb)<p style="line-height: 0.25;"></p>
 
-We then tested ESMC embeddings from the 6 billion parameter model and found that they provided better results.
-  - ESMC-6B layer sweep:
-    - Embeddings: [layer_sweep](https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep)
-- Script: 
-    - Comparison to AF3 representations:
-    - Script: 
+We then tested ESMC embeddings from the 6 billion parameter model, beginning with a layer sweep through the 80 transformer models.
+  - ESMC embeddings for the layer sweep: [layer_sweep](https://huggingface.co/datasets/lariferg/PUptide/tree/main/ESMC_embeddings/layer_sweep)
+  - Script for the layer sweep: [PUptide_development_ESMC_layer_sweep.ipynb](https://colab.research.google.com/github/lariferg/PUptide/blob/main/scripts/PUptide_development_ESMC_layer_sweep.ipynb)
+
 
 ## References
 
