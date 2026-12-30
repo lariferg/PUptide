@@ -10,8 +10,7 @@ For independent evaluation, we used [reviewed C. elegans proteins from Uniprot p
 This tool is can be used to make predictions on how proteins are proteolytically processed by proprotein convertases. It can also be used to discover candidate bioactive peptide precursors.
 
 ## Associated paper
-PUptide: Predicting proprotein convertase cleavage sites using learned protein representations and positive–unlabelled learning
-(research square pending)
+[PUptide: Predicting proprotein convertase cleavage sites using learned protein representations and positive–unlabelled learning](https://www.researchsquare.com/article/rs-12239888/v1)
 
 The source data used to generate PUptide are available on [Hugging Face](http://huggingface.co/datasets/lariferg/PUptide/tree/main).
 
